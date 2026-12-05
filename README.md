@@ -2,14 +2,13 @@
 
 An enterprise-grade, **24/7 Retail Banking Customer Care & Security Concierge** built with **Microsoft AutoGen (`autogen-agentchat`)**, **SQLite**, and **Streamlit**. 
 
-Unlike single-prompt chatbots that only answer static FAQs, this system coordinates a specialized swarm of autonomous agents governed by the **RCTFR** (**R**ole, **C**ontext, **T**ask, **F**ormat, **R**ules) framework, backed by a real-time SQLite core banking ledger and protected by a **2-Factor Human-in-the-Loop (HITL) Authorization Gate** for all state-mutating operations.
+Unlike single-prompt chatbots that only answer static FAQs, this system coordinates a specialized swarm of autonomous agents governed by the backed by a real-time SQLite core banking ledger and protected by a **2-Factor Human-in-the-Loop (HITL) Authorization Gate** for all state-mutating operations.
 
 ---
 
 ## ✨ Key Features
 
 * **Multi-Agent Swarm Orchestration (`SelectorGroupChat`):** Dynamically routes customer requests across four specialized agents without forcing the user to repeat context.
-* **RCTFR Prompt Governance:** Every agent is strictly bounded by **R**ole, **C**ontext, **T**ask, **F**ormat, and **R**ules to prevent hallucinated account figures or unauthorized actions.
 * **2-Factor Human-in-the-Loop (HITL) Security Gate:**
   * **Read-Only Operations** (balances, ledgers, EMI math, policy lookups) execute instantaneously.
   * **High-Risk Mutations** (card freezes/unfreezes and formal fraud disputes) are intercepted, assigned a **Risk Score (`0–100`)**, and staged in an **Above-the-Fold 2FA Authorization Dock** displaying a **Before → After State Diff** until explicitly approved or rejected by the customer.
